@@ -5179,6 +5179,8 @@ SOKOL_GFX_API_DECL sg_d3d11_view_info sg_d3d11_query_view_info(sg_view view);
 
 // Metal: return __bridge-casted MTLDevice
 SOKOL_GFX_API_DECL const void* sg_mtl_device(void);
+// Metal: return __bridge-casted MTLCommandQueue (command buffers committed to it run after sg_commit()'s)
+SOKOL_GFX_API_DECL const void* sg_mtl_command_queue(void);
 // Metal: return __bridge-casted MTLRenderCommandEncoder when inside render pass (otherwise zero)
 SOKOL_GFX_API_DECL const void* sg_mtl_render_command_encoder(void);
 // Metal: return __bridge-casted MTLComputeCommandEncoder when inside compute pass (otherwise zero)
@@ -22630,6 +22632,18 @@ SOKOL_API_IMPL const void* sg_mtl_device(void) {
     #if defined(SOKOL_METAL)
         if (nil != _sg->mtl.device) {
             return (__bridge const void*) _sg->mtl.device;
+        } else {
+            return 0;
+        }
+    #else
+        return 0;
+    #endif
+}
+
+SOKOL_API_IMPL const void* sg_mtl_command_queue(void) {
+    #if defined(SOKOL_METAL)
+        if (nil != _sg->mtl.cmd_queue) {
+            return (__bridge const void*) _sg->mtl.cmd_queue;
         } else {
             return 0;
         }
