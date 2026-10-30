@@ -41,6 +41,6 @@ The context for doing this work was I needed something to work in audio plugins,
 
 I intend to update this repo semi-regularly. 
 
--   Main repo: [https://github.com/floooh/sokol](https://github.com/floooh/sokol/commit/d134baeaecfc082deebdd9c9eafd6b8127e926af)
--   Shader compiler repo: [https://github.com/floooh/sokol-tools](https://github.com/floooh/sokol-tools/commit/701f157ed99162b6f296501dce51bf29a893b9bc)
--   Shader compiler recompiled binaries: [https://github.com/floooh/sokol-tools-bin](https://github.com/floooh/sokol-tools-bin/commit/a06f19929ff8f9824ec6dd87c21329b1f205809e)
+-   Main repo: [https://github.com/floooh/sokol](https://github.com/floooh/sokol/tree/96691ad0505d0e136552d0a11e239ae5a78d9fbd)
+-   Shader compiler repo: [https://github.com/floooh/sokol-tools](https://github.com/floooh/sokol-tools/tree/61679bdac66e44f515a167b6f231012bd1c72c6b)
+-   Shader compiler recompiled binaries: [https://github.com/floooh/sokol-tools-bin](https://github.com/floooh/sokol-tools-bin/tree/b975d5642093d62e76a1e088bdae945d6d8b8ff2)
